@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#000;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    background:#f5f5f5;
+    padding:20px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    box-shadow:0 2px 15px rgba(255,255,255,.15);
+}
+
+nav a{
+    color:rgb(0, 0, 0);
+    text-decoration:none;
+    margin:0 20px;
+    font-size:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff9800;
+}
+
+/* Sections */
+
+section{
+    width:85%;
+    margin:auto;
+    padding:70px 0;
+}
+
+h1{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:30px;
+}
+
+p{
+    font-size:20px;
+    line-height:1.8;
+    text-align:center;
+}
+
+/* Cars */
+
+.car{
+    margin:80px 0;
+}
+
+.car h2{
+    text-align:center;
+    font-size:34px;
+    margin-bottom:25px;
+    color:white;
+}
+
+.car img{
+    width:55%;
+    display:block;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(255,255,255,.15);
+    transition:.4s;
+}
+
+.car img:hover{
+    transform:scale(1.04);
+}
+
+.right img{
+    margin-left:auto;
+}
+
+.left img{
+    margin-right:auto;
+}

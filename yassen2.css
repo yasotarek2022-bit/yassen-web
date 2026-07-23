@@ -1,0 +1,39 @@
+body{
+    background-color: black;
+}
+h1{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 70px;
+    font-weight:bold;
+    color: whitesmoke;
+}
+img{
+    width:100%;
+    border-radius:20px;
+    margin-top:10px;
+    transition:.4s;
+    box-shadow:0 5px 15px rgba(255,255,255,.15);
+
+}
+img:hover{
+    transform: scale(1.00);
+}
+#dream{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size:40px;
+    font-weight:bold;
+    color: whitesmoke;
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size:70px;
+    font-weight:bold;
+    color: whitesmoke;
+}
+h6{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    color: whitesmoke;
+}
